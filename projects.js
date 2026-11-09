@@ -85,7 +85,7 @@ const projects = {
 const root = document.querySelector('#projects');
 const $ = (id) => root.querySelector('#' + id);
 const tabs = [...root.querySelectorAll('[role="tab"]')];
-let current = tabs[0].dataset.project;
+let current = 'cv';
 let activeScreen = 0;
 function showScreen(index) {
   activeScreen = index;
@@ -98,7 +98,7 @@ function showScreen(index) {
 function selectProject(key) {
   current = key;
   const project = projects[key];
-  for (const field of ['name','title','summary','situation','input','output','check']) {
+  for (const field of ['name','type','disclosure','title','summary','situation','input','output','check']) {
     $('project-' + field).textContent = project[field];
   }
   tabs.forEach((tab) => {
@@ -155,7 +155,7 @@ root.querySelectorAll('dialog').forEach(dialog => dialog.addEventListener('click
 selectProject(current);
 
 const proof = document.querySelector('.proof-card');
-const proofTab = tabs[Math.floor(Math.random() * tabs.length)];
+const proofTab = tabs.find(tab => tab.dataset.project === 'cv');
 const proofKey = proofTab.dataset.project;
 const proofProject = projects[proofKey];
 const proofImage = proof.querySelector('.proof-thumb');

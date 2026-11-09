@@ -1,0 +1,13 @@
+/* Light paper integration; the standalone game keeps its own theme. */
+:root{color-scheme:light;--graphite:#f6f6f2;--mint:#167344}
+html,body{overflow-x:hidden;background:#f6f6f2;color:#282c2e}
+.page{max-width:none;padding:0 0 8px!important}
+.intro{margin-top:0!important}
+h1:before{background:#282c2e}
+h1:after{background:#167344}
+.invitation .instruction{color:#59635d}
+.board .owner-voice{background:none!important;height:auto;font:400 clamp(18px,3.2vw,29px)/1.2 Neucha,sans-serif;color:#59635d;text-align:center}
+.board[data-state="robot-result"] .owner-voice{color:#246539}
+.board .art{bottom:40px;padding:0;max-height:calc(100% - 120px)}
+@media(max-width:600px){.board .owner-voice{font-size:clamp(13px,3.6vw,20px)}.board .art{max-height:calc(100% - 100px)}}
+@media(max-width:400px){.board{height:350px}.zone-label{padding:14px 3px 0}.zone-label h2{font-size:15px}.zone-label p{font-size:11px;margin-top:6px}.direction-hint{top:31%;left:0;width:100%}.direction-hint span{font-size:11px;white-space:normal}.ticket{top:55%}}

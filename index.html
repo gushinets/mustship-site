@@ -1,21 +1,32 @@
 <!doctype html>
 <html lang="ru">
 <head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://mustship-inquiry-api.expertgk-7913.chatgpt.site; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://mustship.ru/">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="mustShip — команда, которая ценит понятные решения, открытый диалог и ответственность за результат. Разрабатываем веб-сервисы, автоматизируем работу и соединяем системы.">
+  <meta name="description" content="Разрабатываем веб-сервисы, автоматизируем заявки и документы, соединяем системы. Начнём с вашей задачи и согласуем первый этап до старта.">
   <meta name="theme-color" content="#f5f5f1">
-  <title>mustShip — Реализовать. Нельзя откладывать.</title>
+  <title>mustShip — разработка сервисов и автоматизация</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/fonts.css?v=633d98c79776">
   <link rel="stylesheet" href="styles.css?v=4870647dc130">
   <link rel="stylesheet" href="projects.css?v=31813f8bc629">
-  <script src="projects.js?v=6f4597a74d8e" defer></script>
+  <script src="projects.js?v=3dfac6ece208" defer></script>
   <script src="app.js?v=f4d5e3f42f3c" defer></script>
   <link rel="stylesheet" href="about.css?v=b94dd4b6bb6f">
   <link rel="stylesheet" href="hero.css?v=67abba054169">
+  <link rel="stylesheet" href="unified.css?v=7430be15340c">
+  <script src="inquiry.js?v=8a5faa51d722" defer></script>
+  <link rel="stylesheet" href="automation-game.css?v=2848be8ca337">
+  <script src="automation-game.js?v=306c685cb664" defer></script>
+  <link rel="stylesheet" href="editorial.css?v=0c57ff6e90f5">
+  <link rel="stylesheet" href="heading-assets.css?v=0bdd1ca66b6e">
+  <link rel="stylesheet" href="brush-headings.css?v=42577408c211">
 </head>
 <body>
+
   <a class="skip-link" href="#main">Перейти к содержанию</a>
   <div class="sheet" id="top">
     <header class="header header-approved">
@@ -23,8 +34,8 @@
         <span class="brand-art"><img src="assets/logo-v2.jpg" alt="mustShip" width="1280" height="427"></span>
         <span class="brand-descriptor">разработка сервисов<br>автоматизация процессов</span>
       </a>
-      <nav aria-label="Основная навигация"><a href="#team">О нас</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#process">Процесс</a><a href="#contact">Контакты</a></nav>
-      <a class="button header-cta" href="#contact">Обсудить задачу <svg class="pencil-arrow" viewBox="0 0 36 20" aria-hidden="true"><use href="#arrow-right"/></svg></a>
+      <nav aria-label="Основная навигация"><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#process">Процесс</a><a href="#team">Команда</a></nav>
+      <a class="button header-cta" href="#contact">Написать Василисе <svg class="pencil-arrow" viewBox="0 0 36 20" aria-hidden="true"><use href="#arrow-right"/></svg></a>
     </header>
 
     <main id="main">
@@ -39,7 +50,7 @@
           <div class="hero-art-window">
             <p class="proof-label"><span class="visually-hidden">✓ реализовано</span><img src="assets/hero-approved-realized.jpg" width="426" height="61" alt="" decoding="async"></p>
             <div class="hero-art-scene">
-              <figure class="approved-art" id="process" aria-label="От идеи к работающему сервису: салфетка, прототип, код и ноутбук.">
+              <figure class="approved-art" id="process-illustration" aria-label="От идеи к работающему сервису: салфетка, прототип, код и ноутбук.">
                 <picture>
                   <source media="(max-width: 1099px)" srcset="assets/hero-laptop-mobile.webp?v=164981f80d7a">
                   <img src="assets/hero-composition.webp?v=8a13a464315a" width="1821" height="1041" alt="Карандашная иллюстрация: идея, прототип, код и ноутбук с примером проекта." decoding="async" fetchpriority="high">
@@ -48,10 +59,10 @@
               <div class="hero-screen" aria-label="Пример реализованного проекта">
                 <div class="proof-group">
                   <article class="proof-card" aria-labelledby="proof-title">
-                    <img class="proof-thumb" src="assets/projects/hero/translator-window.webp" alt="Упрощённая карандашная иллюстрация сценария Live Translator" width="360" height="638" loading="eager">
-                    <div class="proof-copy"><h2 id="proof-title">Работа с голосом</h2><p>Распознаём речь, переводим и озвучиваем текст. Помогаем общаться на разных языках и работать с голосом.</p></div>
+                    <img class="proof-thumb" src="assets/projects/hero/cv-window.webp" alt="CV Screener: пример поиска сведений в документах" width="360" height="748" loading="eager">
+                    <div class="proof-copy"><span class="hero-proof-status">Прототип на тестовых данных</span><h2 id="proof-title">Поиск и анализ данных</h2><p>Помогаем находить сведения в документах и проверять ответы по источникам.</p></div>
                     <div class="proof-actions" aria-label="Посмотреть проекты">
-                      <a class="proof-action proof-action-primary" href="https://livetranslator.anytoolai.store/" target="_blank" rel="noopener noreferrer"><svg class="proof-action-arrow proof-action-arrow-left" viewBox="0 0 36 20" aria-hidden="true"><use href="#arrow-right"/></svg><span>Посмотреть в работе</span></a>
+                      <a class="proof-action proof-action-primary" href="#projects"><svg class="proof-action-arrow proof-action-arrow-left" viewBox="0 0 36 20" aria-hidden="true"><use href="#arrow-right"/></svg><span>Посмотреть пример</span></a>
                       <a class="proof-action proof-action-secondary" href="#projects"><span>К другим проектам</span><svg class="proof-action-arrow proof-action-arrow-down" viewBox="0 0 20 26" aria-hidden="true"><path d="M10 2Q9.5 12 10 23M3 16L10 23L17 16M11 3L10.8 21"/></svg></a>
                     </div>
                   </article>
@@ -60,57 +71,47 @@
             </div>
           </div>
           <div class="hero-message">
-            <p class="hero-copy">Создаём сервисы под ваши задачи. Автоматизируем работу с заявками и документами, связываем CRM, таблицы и другие системы.</p>
-            <p class="hero-outcome"><span>Меньше времени на рутину.</span><span>Больше — на жизнь и развитие.</span></p>
+            <p class="hero-copy">Разрабатываем веб-сервисы. Автоматизируем заявки, документы и обмен данными.</p>
+            <p class="hero-outcome">Меньше ручной работы.<br>Больше времени на жизнь и развитие.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#contact">Обсудить с Василисой <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="#services">Посмотреть услуги</a>
+            </div>
+            <p class="hero-helper">Для первого разговора достаточно описать задачу своими словами.</p>
             <ul class="benefits" aria-label="Как мы работаем">
               <li><svg class="sketch-art" viewBox="0 0 44 44" aria-hidden="true"><use class="pencil-echo" href="#benefit-launch" transform="translate(.5 .4)"/><g id="benefit-launch"><path d="M14 26C17 18 25 8 38 6c-1 13-9 22-17 25Zm4-8h-6l-6 9 8-1m15 1v6l-9 6 1-8"/><circle cx="28" cy="16" r="3.5"/><path class="sketch-accent" d="M13 30q-7-1-7 8 8 0 9-6M3 33l-1 3m9 5-3 1"/></g></svg><span>Быстрый <br>старт</span></li>
               <li><svg class="sketch-art" viewBox="0 0 44 44" aria-hidden="true"><use class="pencil-echo" href="#benefit-process" transform="translate(.5 .4)"/><g id="benefit-process"><path d="M4 5h11v9H4Zm24 13h11v9H28ZM4 31h11v9H4ZM16 9h12q6 0 6 6m-3-3 3 4 3-4M27 23H16q-6 0-6 5m-3-3 3 4 3-4"/><path class="sketch-accent" d="m7 9 2 2 3-4m19 16 2 2 3-4m-29 16 2 2 3-4"/></g></svg><span>Понятный <br>процесс</span></li>
               <li><svg class="sketch-art" viewBox="0 0 44 44" aria-hidden="true"><use class="pencil-echo" href="#benefit-dialogue" transform="translate(.5 .4)"/><g id="benefit-dialogue"><path d="M8 6h20q4 0 4 4v10q0 4-4 4H17l-8 6v-6H8q-4 0-4-4V10q0-4 4-4Zm27 11h1q4 0 4 4v9q0 4-4 4h-2v5l-7-5h-5q-4 0-4-4v-2"/><path class="sketch-accent" d="M11 13h14m-14 5h9m7 11h6"/></g></svg><span>Честная <br>коммуникация</span></li>
               <li><svg class="sketch-art" viewBox="0 0 44 44" aria-hidden="true"><use class="pencil-echo" href="#benefit-result" transform="translate(.5 .4)"/><g id="benefit-result"><path d="M7 7q15-1 30 0 3 0 3 3v23q0 3-3 3H7q-3 0-3-3V10q0-3 3-3Zm-3 8h36"/><circle cx="9" cy="11" r=".8"/><circle cx="13" cy="11" r=".8"/><circle cx="17" cy="11" r=".8"/><path class="sketch-accent" d="m13 25 7 7 12-13"/></g></svg><span>Реальный <br>результат</span></li>
             </ul>
-            <div class="hero-actions">
-              <a class="button primary" href="#contact">Обсудить задачу <svg class="pencil-arrow" viewBox="0 0 36 20" aria-hidden="true"><use href="#arrow-right"/></svg></a>
-              <a class="button secondary" href="#projects">Посмотреть проекты</a>
-            </div>
-            <p class="hero-helper">Для первого разговора достаточно<br>описать задачу своими словами.</p>
           </div>
         </div>
       </section>
 
-      <section class="services services-approved ruled" id="services" aria-labelledby="services-title">
-        <h2 class="services-title hand-title" id="services-title"><span class="visually-hidden">Что делаем</span><img class="services-title-art" src="assets/services-approved-title.webp" width="690" height="163" alt="" loading="lazy" decoding="async"></h2>
-        <p class="services-intro section-intro"><span>Разберём вашу задачу и подберём решение.</span> <span>Объясним, где поможет ИИ, а где он не нужен.</span></p>
-        <div class="services-grid">
-          <article class="service sketch-box">
-            <div class="service-copy"><h3>Документы <br>и отчёты</h3><p>Автоматизируем заполнение и расчёты. Вам остаётся проверить результат.</p></div>
-            <img class="service-drawing" src="assets/service-documents-study.webp" width="330" height="239" alt="" loading="lazy" decoding="async">
-          </article>
-          <article class="service sketch-box">
-            <div class="service-copy"><h3>Интеграции <br>систем</h3><p>Свяжем CRM, таблицы, почту и мессенджеры. Меньше ручного переноса данных.</p></div>
-            <img class="service-drawing" src="assets/service-integrations-study.webp" width="321" height="226" alt="" loading="lazy" decoding="async">
-          </article>
-          <article class="service sketch-box">
-            <div class="service-copy"><h3>Ремонт <br>автоматизаций</h3><p>Починим сбой в вашем сценарии. Сохраним рабочие части.</p></div>
-            <img class="service-drawing" src="assets/service-repair-study.webp" width="314" height="232" alt="" loading="lazy" decoding="async">
-          </article>
-          <article class="service sketch-box">
-            <div class="service-copy"><h3>ИИ-консультанты</h3><p>Отвечают по вашим материалам, собирают обращения и <span class="service-word">передают</span> <span class="service-word">сложные</span> <span class="service-word">вопросы</span> <span class="service-word">человеку.</span></p></div>
-            <img class="service-drawing" src="assets/service-ai-consultant-study.webp" width="331" height="259" alt="" loading="lazy" decoding="async">
-          </article>
-          <article class="service sketch-box">
-            <div class="service-copy"><h3>Отдельный этап <br>проекта</h3><p>Выполним отдельную часть проекта. Результат и цену согласуем заранее.</p></div>
-            <img class="service-drawing" src="assets/service-project-stage-study.webp" width="294" height="231" alt="" loading="lazy" decoding="async">
-          </article>
-        </div>
-      </section>
+
+      <section class="services services-approved services-vivid ruled" id="services" aria-labelledby="services-title">
+ <div class="section-header"><h2 class="section-title brush-heading" id="services-title"><span class="brush-title-text">Чем можем помочь</span></h2><p>Найдите свою ситуацию. Покажем, что можно упростить.</p></div>
+ <div class="services-grid"><article class="service-story"><img class="service-illustration" src="assets/service-documents-study.webp" width="330" height="250" alt="" loading="lazy"><div class="service-narrative"><h3>Цифры уже есть. Отчёт опять с нуля?</h3><p class="service-situation">Каждый месяц собирать данные из файлов, переносить в шаблон, ловить ошибки в расчётах.</p><div class="service-solution"><span class="service-solution-label"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#solution-mark"/></svg>Что изменим</span><p>Настроим сборку отчёта или документа из ваших данных по вашим правилам.</p></div></div><a class="service-story-action" href="#contact" data-choice="Документы и отчёты">Собрать документ из моих данных</a></article>
+<article class="service-story"><img class="service-illustration" src="assets/service-integrations-study.webp" width="330" height="250" alt="" loading="lazy"><div class="service-narrative"><h3>Клиент написал — коллега не увидел</h3><p class="service-situation">Форма, почта, таблица и CRM живут каждая своей жизнью.</p><div class="service-solution"><span class="service-solution-label"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#solution-mark"/></svg>Что изменим</span><p>Свяжем их: контакт сохраняется, сделка обновляется, нужный сотрудник получает уведомление.</p></div></div><a class="service-story-action" href="#contact" data-choice="Интеграции систем">Связать мои сервисы</a></article>
+<article class="service-story"><img class="service-illustration" src="assets/service-repair-study.webp" width="330" height="250" alt="" loading="lazy"><div class="service-narrative"><h3>Вчера работало. Сегодня заявки пропали.</h3><p class="service-situation">Бот молчит, новых строк в таблице нет, сотрудники снова проверяют почту вручную.</p><div class="service-solution"><span class="service-solution-label"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#solution-mark"/></svg>Что изменим</span><p>Разберём путь данных, найдём причину сбоя и восстановим проблемный участок.</p></div></div><a class="service-story-action" href="#contact" data-choice="Ремонт автоматизаций">Разобраться в сбое</a></article>
+<article class="service-story"><img class="service-illustration service-illustration-facing-copy" src="assets/service-ai-consultant-study.webp" width="330" height="250" alt="" loading="lazy"><div class="service-narrative"><h3>Ещё раз объяснять одно и то же?</h3><p class="service-situation">Условия, документы, следующий шаг — похожие вопросы съедают внимание команды.</p><div class="service-solution"><span class="service-solution-label"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#solution-mark"/></svg>Что изменим</span><p>Соберём консультанта по вашим материалам, который принимает обращения и передаёт сложные вопросы человеку.</p></div></div><a class="service-story-action" href="#contact" data-choice="ИИ-консультанты">Подготовить консультанта</a></article>
+<article class="service-story"><img class="service-illustration" src="assets/service-project-stage-study.webp" width="330" height="250" alt="" loading="lazy"><div class="service-narrative"><h3>Нужная функция всё ещё «на потом»</h3><p class="service-situation">Своя команда занята основным продуктом, а кабинет, интеграция или импорт документов ждут.</p><div class="service-solution"><span class="service-solution-label"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#solution-mark"/></svg>Что изменим</span><p>Возьмём отдельную часть разработки и согласуем её границы с вашим разработчиком.</p></div></div><a class="service-story-action" href="#contact" data-choice="Отдельный этап проекта">Обсудить функцию</a></article>
+<article class="service-story" id="other-task"><img class="service-illustration" src="assets/service-other-task-v1.webp" width="660" height="495" alt="" loading="lazy"><div class="service-narrative"><h3>У вас другая задача?</h3><p class="service-situation">Есть идея сервиса или рабочая проблема, которая не укладывается в готовый список услуг.</p><div class="service-solution"><span class="service-solution-label"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#solution-mark"/></svg>Что изменим</span><p>Разберём вашу ситуацию, уточним, что должно получиться, и предложим, с чего начать.</p></div></div><a class="service-story-action" href="#contact" data-choice="Разобраться, с чего начать">Рассказать о своей задаче</a></article></div>
+
+</section>
+<section class="automation-game-section ruled" id="automation-demo" aria-label="Автоматизация одной опции — игра с человеком и роботом">
+ <iframe id="automation-game-frame" class="automation-game-frame" src="automation-game/index.html" title="Автоматизация одной опции — интерактивная игра" loading="lazy" scrolling="no"></iframe>
+ <div class="automation-game-contact"><a class="button primary" id="automation-discuss" href="#contact" data-choice="Автоматизировать один процесс">Обсудить мою рутину</a></div>
+</section>
 
       <section class="projects-showcase" id="projects" aria-labelledby="projects-title">
-    <header class="section-heading">
-      <h2 id="projects-title"><span class="sr-only">Наши проекты</span></h2>
+    <header class="section-header">
+      <h2 class="section-title brush-heading" id="projects-title"><span class="brush-title-text">Наши проекты</span></h2>
       <p class="section-intro">Посмотрите, как устроены наши решения.<br>Обсудим, что поможет Вам и вашей команде.</p>
     </header>
 
-    <div class="project-tabs" role="tablist" aria-label="Проекты mustShip">
+
+<div class="project-tabs" role="tablist" aria-label="Проекты mustShip">
       <button id="tab-translator" class="project-tab" role="tab" type="button" aria-selected="true" aria-controls="project-panel" data-project="translator"><img loading="eager" class="project-icon" src="assets/projects/icons/translator.webp" width="48" height="48" alt="" aria-hidden="true" decoding="async"><span class="tab-title">Работа с голосом</span></button>
       <button id="tab-cv" class="project-tab" role="tab" type="button" aria-selected="false" tabindex="-1" aria-controls="project-panel" data-project="cv"><img loading="eager" class="project-icon" src="assets/projects/icons/cv.webp" width="48" height="48" alt="" aria-hidden="true" decoding="async"><span class="tab-title">Поиск и анализ данных</span></button>
       <button id="tab-scope" class="project-tab" role="tab" type="button" aria-selected="false" tabindex="-1" aria-controls="project-panel" data-project="scope"><img loading="eager" class="project-icon" src="assets/projects/icons/scope.webp" width="48" height="48" alt="" aria-hidden="true" decoding="async"><span class="tab-title">Анализ по критериям</span></button>
@@ -123,7 +124,7 @@
     <section class="showcase" id="project-panel" role="tabpanel" aria-labelledby="tab-translator" tabindex="0">
       <div class="project-visual">
         <div class="project-visual-content">
-        <div class="visual-heading"><span id="project-name"></span></div>
+        <div class="visual-heading"><span id="project-name"></span><span class="project-type" id="project-type"></span></div>
         <div class="screen-toolbar" id="screen-toolbar">
           <div class="screen-steps" id="screen-steps" aria-label="Экраны проекта"></div>
           <button class="zoom-control" id="screen-zoom" type="button" aria-label="Рассмотреть экран"><span>Рассмотреть<span class="zoom-extra"> экран</span></span><span class="zoom-icon" aria-hidden="true">⤢</span></button>
@@ -144,18 +145,18 @@
       <div class="project-copy">
         <div class="project-copy-content">
         <h3 id="project-title"></h3>
-        <p class="project-summary" id="project-summary"></p>
-        <div class="project-details" id="project-details">
+        <p class="project-summary" id="project-summary"></p><p class="project-disclosure" id="project-disclosure"></p>
+        <details class="project-details" id="project-details"><summary>Что на входе и как проверить результат</summary><div class="project-details-inner">
           <p class="situation" id="project-situation"></p>
           <dl class="project-facts">
             <div><dt>Что на входе</dt><dd id="project-input"></dd></div>
             <div><dt>Что получаем</dt><dd id="project-output"></dd></div>
             <div><dt>В работе</dt><dd id="project-check"></dd></div>
           </dl>
-        </div>
+        </div></details>
         </div>
         <div class="project-actions">
-          <a class="button primary" id="discuss" href="#contact">Обсудить мою задачу <span aria-hidden="true">↗</span></a>
+          <a class="button primary" id="discuss" href="#contact">Обсудить похожую задачу <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -171,21 +172,30 @@
 
       <div class="about-sheet">
   <section class="about-people" id="team" aria-labelledby="about-title">
-    <div class="about-heading">
-      <h2 class="about-brush-title about-brush-people" id="about-title"><span class="about-sr-only">Кто мы</span></h2>
+    <div class="section-header">
+      <h2 class="section-title brush-heading" id="about-title"><span class="brush-title-text">Кто мы</span></h2>
       <p>mustShip — небольшая команда разработки.<br> Разбираемся в вашей задаче и превращаем её в работающий инструмент.</p>
     </div>
     <div class="about-members">
-      <article class="about-member">
-        <div class="about-portrait about-natalia" role="img" aria-label="Наталья Гушинец"></div>
+<article class="about-member about-vasilisa" id="vasilisa">
+        <div class="member-portrait"><img src="assets/vasilisa/portrait.png" alt="Василиса Ладова, консультант mustShip" width="1254" height="1254" loading="lazy" decoding="async"></div>
         <div class="about-member-content">
-          <h3>Наталья Гушинец</h3>
-          <p class="about-role"><mark>Задача и общение</mark></p>
-          <p class="about-bio">Помогаю описать задачу, собрать вводные и организовать работу. Веду коммуникацию по проекту.</p>
+          <h3>Василиса Ладова</h3>
+          <p class="about-role"><mark>Консультант mustShip</mark></p>
+          <p class="about-bio">Помогу разобраться в задаче, выбрать подходящее решение и договориться о следующем шаге.</p>
+          <p class="about-person-note">Начнём с того, что вы хотите упростить.</p>
         </div>
       </article>
       <article class="about-member">
-        <div class="about-portrait about-mikhail" role="img" aria-label="Михаил Гушинец"></div>
+        <div class="member-portrait"><img src="assets/natalia-gushinets.webp" width="140" height="167" alt="Наталья Гушинец" loading="lazy"></div>
+        <div class="about-member-content">
+          <h3>Наталья Гушинец</h3>
+          <p class="about-role"><mark>Проджект-менеджер</mark></p>
+          <p class="about-bio">Веду проект и помогаю команде и заказчику понимать друг друга. Перевожу с программистского на заказчиковый и обратно.</p>
+        </div>
+      </article>
+      <article class="about-member">
+        <div class="member-portrait"><img src="assets/mikhail-gushinets.webp" width="140" height="167" alt="Михаил Гушинец" loading="lazy"></div>
         <div class="about-member-content">
           <h3>Михаил Гушинец</h3>
           <p class="about-role"><mark>Разработка и архитектура</mark></p>
@@ -193,8 +203,10 @@
           <p class="about-person-note">Профильное высшее образование в ИИ</p>
         </div>
       </article>
-      <article class="about-member about-crew">
-        <div class="about-crew-portrait"><img src="assets/distributed-team.png" alt="Условное изображение распределённой команды" width="1145" height="1374" loading="lazy" decoding="async"></div>
+
+
+<article class="about-member about-crew">
+        <div class="member-portrait"><img src="assets/distributed-team.png" alt="Условное изображение распределённой команды" width="1145" height="1374" loading="lazy" decoding="async"></div>
         <div class="about-member-content">
           <h3>Распределённая команда</h3>
           <p class="about-role"><mark>Командная разработка</mark></p>
@@ -203,47 +215,38 @@
       </article>
     </div>
   </section>
-  <section class="about-principles" aria-labelledby="principles-title">
-    <div class="about-principles-heading">
-      <h2 class="about-brush-title about-brush-principles" id="principles-title"><span class="about-sr-only">Как мы работаем</span></h2>
-      <p>Чтобы вы понимали, что получаете, сколько это стоит и кто за это отвечает.</p>
+  <section class="about-principles principles-vivid" id="process" aria-labelledby="principles-title"><div class="section-header"><h2 class="section-title brush-heading" id="principles-title"><span class="brush-title-text">Как мы работаем</span></h2><p>Что для нас важно в работе с вами.</p></div><div class="principles-vivid-grid"><article><h3>Сохраняем ваши рабочие инструменты</h3><p>Сначала разберёмся, как вы уже работаете: где ведёте клиентов, храните данные и готовите документы. Сохраним то, что вам удобно, и свяжем сервисы, между которыми приходится переносить данные вручную.</p></article><article><h3>Проверка — на ваших задачах</h3><p>До разработки выбираем примеры: какой документ должен получиться, куда должна дойти заявка, что увидит сотрудник. По этим результатам вы принимаете работу.</p></article><article><h3>За программу отвечают специалисты</h3><p>Рационально подходим к использованию ИИ как инструмента. Архитектуру, проверку работы и исправления ведут разработчики. Технические решения остаются их ответственностью.</p></article><article><h3>Новая идея получает отдельную оценку</h3><p>Если появляется «а ещё давайте…», сверяем просьбу с согласованным объёмом. Вы видите, что добавится к работе, и принимаете решение до её начала.</p></article></div></section>
+  <section class="prototype-faq prototype-section" aria-labelledby="faq-title"><div class="section-header"><h2 class="section-title brush-heading" id="faq-title"><span class="brush-title-text">Вопросы и ответы</span></h2></div><details><summary>У нас всё в Excel. Придётся менять систему?</summary><p>Если таблица выполняет свою задачу, её можно сохранить. Посмотрим, как в неё попадают данные и какие операции делаются вручную. Например, свяжем форму с вашей таблицей и уведомлением сотруднику.</p></details>
+<details><summary>Я знаю, что мешает. Но не умею писать ТЗ.</summary><p>Покажите один рабочий эпизод: откуда приходит информация, что с ней делает сотрудник и где возникает задержка. Подойдут пример документа, скриншот или короткое описание. Поможем перевести это в требования к результату.</p></details>
+<details><summary>Автоматизация уже есть — просто сломалась.</summary><p>Для начала полезны последний успешный пример и то, что изменилось перед сбоем. Разберём существующий сценарий и оценим нужное исправление; объём ремонта зависит от найденной причины.</p></details>
+<details><summary>Нам правда нужен ИИ?</summary><p>Заполнение шаблона и расчёт по заданной формуле могут обходиться обычной программой. Для поиска по документам или работы с текстом рассмотрим ИИ и заранее обсудим, где нужна проверка человеком.</p></details>
+<details><summary>В процессе можно будет что-то добавить?</summary><p>Новую функцию сначала сопоставим с текущими договорённостями. Если она расширяет объём, отдельно оценим работу и обсудим её влияние на стоимость и срок. Вы сможете решить, делать её сейчас или оставить на следующий этап.</p></details>
+<details><summary>Кто будет поддерживать решение после запуска?</summary><p>Обсудим, где работает сервис, кто имеет доступы и кто отвечает за его обслуживание. Передачу результата, сопровождение и расходы на внешние сервисы согласуем до начала работы.</p></details></section>
+  <section class="contact ruled prototype-contact" id="contact" aria-labelledby="contact-title">
+
+<div class="contact-main">
+      <h2 class="section-title brush-heading" id="contact-title"><span class="brush-title-text">Напишите нам</span></h2>
+      <p class="contact-copy">Расскажите, что хотите упростить.<br>Начнём с вашей задачи и понятного первого шага.</p>
+      <div class="contact-person"><img src="assets/vasilisa/portrait.png" width="72" height="72" alt="Василиса Ладова, консультант mustShip" loading="lazy"><p><strong>Василиса Ладова</strong><span>Первое знакомство и разбор вашей задачи</span></p></div>
+      <p class="contact-next">Можно начать с примера: формы, скриншота ошибки или документа, который приходится заполнять вручную. Так разговор пойдёт о вашей ситуации.</p>
+      <p class="email-label">Удобнее написать письмо?</p><div class="email-strip"><a href="mailto:MustShip.gushinets@gmail.com?subject=%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%81%D0%B5%3A%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%20%D0%B4%D0%BB%D1%8F%20mustShip">MustShip.gushinets@gmail.com</a><button class="copy-email" type="button" aria-label="Скопировать email">⧉</button></div>
     </div>
-    <div class="about-principles-grid">
-      <article>
-        <h3>За программу отвечают специалисты</h3>
-        <p>ИИ помогает нам писать код. Разработчики продумывают, как устроена программа, проверяют её работу и исправляют ошибки. Техническую часть проекта ведёт Михаил.</p>
-      </article>
-      <article>
-        <h3>Вы проверяете результат на своих задачах</h3>
-        <p>Проверяем, правильно ли заполнен документ и дошла ли заявка до сотрудника. Вы видите работу решения на знакомых примерах и можете оценить его пользу.</p>
-      </article>
-      <article>
-        <h3>Понятно, за что вы платите</h3>
-        <p>Заранее согласуем объём, стоимость и способ проверки результата. Большую задачу делим на этапы: вы видите, что уже работает, и решаете, что развивать дальше.</p>
-      </article>
-      <article>
-        <h3>Учитываем то, чем вы уже пользуетесь</h3>
-        <p>Разбираемся, как устроены ваш сайт, CRM и таблицы. Сохраняем полезные наработки. Объясняем, зачем в вашей задаче нужен ИИ и можно ли обойтись без него.</p>
-      </article>
-    </div>
-  </section>
-  <section class="contact ruled" id="contact" aria-labelledby="contact-title">
-    <div class="contact-main">
-      <h2 class="contact-title about-brush-title about-brush-contact-restored" id="contact-title"><span class="about-sr-only">Связаться с нами</span></h2>
-      <p class="contact-copy section-intro">Расскажите, что хотите запустить или улучшить. Обсудим задачу и предложим, с чего начать.</p>
-      <div class="email-strip"><a href="mailto:MustShip.gushinets@gmail.com">MustShip.gushinets@gmail.com</a><button class="copy-email" type="button" aria-label="Скопировать email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="6" width="11" height="15" rx="1"/><path d="M15 6V3H4v15h4"/></svg></button></div>
-    </div>
-    <div class="contact-checklist sketch-box"><h3>С чего можно начать:</h3><ul><li>Проверить спрос с MVP</li><li>Убрать ручную рутину</li><li>Связать сервисы</li><li>Подключить AI-помощника</li><li>Разобрать текущую систему</li></ul></div>
-    <div class="contact-closing">
-      <a class="button contact-cta" href="mailto:MustShip.gushinets@gmail.com?subject=Обсудить%20задачу">Обсудить задачу <svg class="pencil-arrow" viewBox="0 0 36 20" aria-hidden="true"><use href="#arrow-right"/></svg></a>
-      <div class="contact-signature"><span class="paper-detail paper-contact" aria-hidden="true"></span><img src="assets/header-pencil-lettering.png" alt="Ваши идеи в работающие продукты" width="1860" height="846" decoding="async"></div>
-    </div>
+    <form id="inquiry-form" class="inquiry-form" method="dialog" data-submit-url="https://mustship-inquiry-api.expertgk-7913.chatgpt.site/api/inquiry">
+      <div class="contact-trap" aria-hidden="true"><label for="contact-website">Ваш сайт</label><input id="contact-website" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+      <label for="topic">С чем помочь?</label>
+      <select id="topic" name="topic"><option>Пока не определились</option><option>Автоматизировать один процесс</option><option>Восстановить автоматизацию</option><option>Разобраться, с чего начать</option><option>Документы и отчёты</option><option>Интеграции систем</option><option>Ремонт автоматизаций</option><option>ИИ-консультанты</option><option>Отдельный этап проекта</option></select>
+      <label for="task">Что хотите упростить?</label><textarea id="task" name="task" rows="4" maxlength="2500" required placeholder="Например, заявки приходят на почту, а в таблицу мы переносим их вручную…"></textarea>
+      <label for="reply">Email или Telegram для ответа</label><input id="reply" name="reply" maxlength="200" type="text" autocomplete="off" spellcheck="false" required placeholder="name@company.ru или @username">
+      <button class="prototype-button" type="submit">Отправить заявку</button>
+      <p class="form-prototype-note" id="form-note" role="status" aria-live="polite">Оставьте контакт — Василиса ответит вам по задаче.</p>
+    </form>
   </section>
 </div>
-    </main>
+    </main><footer class="site-footer"><span>mustShip · Реализовать. Нельзя откладывать.</span><a href="mailto:MustShip.gushinets@gmail.com?subject=%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%81%D0%B5%3A%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%20%D0%B4%D0%BB%D1%8F%20mustShip">Написать Василисе</a></footer>
   </div>
 
   <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+    <symbol id="solution-mark" viewBox="0 0 24 24"><path d="M20 10.5V6q0-2-2-2H6Q4 4 4 6v12q0 2 2 2h12q2 0 2-2v-2M8 11.5l4 4L21 6"/></symbol>
     <filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency=".065" numOctaves="3" seed="4" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="2" xChannelSelector="R" yChannelSelector="G"/></filter>
     <filter id="pencil-stroke" x="-15%" y="-15%" width="130%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="2" seed="7" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale=".7" xChannelSelector="R" yChannelSelector="G"/></filter>
     <filter id="service-pencil" x="-12%" y="-12%" width="124%" height="124%">
@@ -257,6 +260,7 @@
     <symbol id="arrow-down" viewBox="0 0 20 36"><path d="M9 3q2 14 1 29M3 24l7 9 7-8"/><path opacity=".35" stroke-width=".8" d="M8 4q2 14 1 27M4 25l7 7 5-7"/></symbol>
     <symbol id="arrow-diagonal" viewBox="0 0 24 24"><path d="M4 20Q11 12 20 4M10 4h10v10"/><path opacity=".35" stroke-width=".8" d="M5 20q7-8 14-15M11 5h8v8"/></symbol>
   </defs></svg>
+
   <div class="toast" role="status" aria-live="polite"></div>
-</body>
+<noscript><div class="no-script-message">Для переключения проектов и отправки заявки включите JavaScript. Написать команде можно по адресу <a href="mailto:MustShip.gushinets@gmail.com?subject=%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%81%D0%B5%3A%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0%20%D0%B4%D0%BB%D1%8F%20mustShip">MustShip.gushinets@gmail.com</a>.</div></noscript></body>
 </html>

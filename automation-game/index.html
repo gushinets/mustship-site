@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#252b2a">
+  <title>mustShip — человек или робот?</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css?v=633d98c79776">
+  <link rel="stylesheet" href="game.css?v=71641d4cfa43">
+  <link rel="preload" href="assets/owner-tired-pencil-v2.webp" as="image">
+  <link rel="preload" href="assets/owner-evening-pencil-v2.webp" as="image">
+  <link rel="preload" href="assets/robot-sad-pencil-v2.webp" as="image">
+  <link rel="preload" href="assets/robot-happy-pencil-v2.webp" as="image">
+  <script type="module" src="game.js?v=5fc660a46f53"></script>
+  <link rel="stylesheet" href="embed.css?v=95e854049a4e">
+  <script src="embed.js?v=36c2a0b8d227" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro"><h1><span>Автоматизация одной опции</span></h1><div class="invitation"><p>Предлагаем попробовать автоматизацию одной опции из рутины вашего бизнеса.</p><p class="instruction" id="instruction">Пусть сервис превращает заявки в деньги без вашего участия. А время останется для других задач и жизни.</p></div></header>
+
+    <section class="board" id="game" data-state="ready" data-phase="ready" tabindex="0" aria-label="Игра: возьмите заявку и отпустите её у человека или робота" aria-describedby="keyboard-help mouse-help">
+      <svg class="pencil-dividers" viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true"><path d="M400 22Q396 121 400 237T397 457M403 40Q399 154 402 259L401 430M800 22Q804 145 800 258T803 455M797 40Q800 170 798 275L799 437"/></svg>
+      <div class="zone owner-zone">
+        <h2 class="sr-only">Владелец бизнеса</h2>
+        <p class="owner-voice"><span id="owner-caption">Вот бы оно само…</span></p>
+        <svg class="art owner-art" viewBox="0 48 360 360" role="img" aria-labelledby="owner-art-title">
+          <title id="owner-art-title">Владелец бизнеса уже собирался домой и с тоской смотрит в сторону новой заявки</title>
+          <image class="owner-frame owner-ready" href="assets/owner-ready-pencil-v2.webp" x="0" y="48" width="360" height="360"/>
+          <image class="owner-frame owner-tired" href="assets/owner-tired-pencil-v2.webp" x="0" y="48" width="360" height="360"/>
+          <image class="owner-frame owner-evening" href="assets/owner-evening-pencil-v2.webp" x="0" y="48" width="360" height="360"/>
+          <rect id="human-target" class="drop-hit" x="207" y="243" width="145" height="135" rx="8" fill="transparent" aria-hidden="true"/>
+          <path class="human-hint" d="M255 218Q264 225 269 238M258 230L269 238L274 224M258 216Q266 221 270 233" fill="none" stroke="#4f855d" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"/>
+        </svg>
+      </div>
+      <div class="zone incoming-zone"><div class="zone-label"><h2>Заявка клиента</h2><p id="round-label">Прилетела как раз под вечер</p></div><div class="direction-hint" aria-hidden="true"><svg viewBox="0 0 240 140"><path d="M111 70Q66 21 13 65M13 65L18 43M13 65L37 66M128 70Q176 21 228 65M228 65L222 43M228 65L202 66M110 73Q65 25 17 64M131 73Q178 25 224 64"/></svg><span id="carry-hint">Клик — взять заявку</span></div><div class="process-letter" aria-hidden="true">Вжух-вжух!</div></div>
+      <div class="zone robot-zone">
+        <div class="zone-label"><h2>Поручить сервису</h2><p id="robot-caption">«Мне! Я для этого и нужен»</p></div>
+        <svg class="art robot-art" viewBox="0 48 360 360" role="img" aria-labelledby="robot-art-title">
+          <title id="robot-art-title">Радостный карандашный робот-сервис тянет руки к заявке</title>
+          <image class="robot-frame robot-ready" href="assets/robot-ready-pencil-v2.webp" x="0" y="48" width="360" height="360"/>
+          <image class="robot-frame robot-sad" href="assets/robot-sad-pencil-v2.webp" x="0" y="48" width="360" height="360"/>
+          <image class="robot-frame robot-happy" href="assets/robot-happy-pencil-v2.webp" x="0" y="48" width="360" height="360"/>
+          <rect id="robot-target" class="drop-hit" x="38" y="76" width="279" height="301" rx="26" fill="transparent" aria-hidden="true"/>
+        </svg><p class="scene-note robot-note" id="robot-note">Только дайте поработать.</p>
+      </div>
+      <div class="ticket" id="ticket" aria-hidden="true"><span class="ticket-top">от клиента</span><strong>Новая<br>заявка</strong><span class="ticket-lines"><i></i><i></i><i></i></span><svg class="ticket-envelope" viewBox="0 0 40 30"><path d="M3 7L36 5L38 26L5 28ZM3 7L21 20L36 5M4 9L20 21L35 8M7 25L14 18M35 23L28 17"/></svg></div>
+      <div class="coins" aria-hidden="true"><i style="--dx:-45px;--dy:-110px;--delay:0s"></i><i style="--dx:15px;--dy:-145px;--delay:.12s"></i><i style="--dx:65px;--dy:-90px;--delay:.22s"></i><i style="--dx:-10px;--dy:-125px;--delay:.34s"></i><i style="--dx:90px;--dy:-65px;--delay:.46s"></i></div><div class="arrival" aria-hidden="true">Прилетела ещё одна!</div>
+    </section>
+    <div class="sr-only"><p id="result-title" role="status" aria-live="polite">Выберите, кому поручить заявку.</p><p id="result-detail"></p></div>
+    <div class="sr-only"><p id="mouse-help">В средней области листик подплывает к курсору. Первый клик берёт заявку, второй отпускает её у компьютера или робота. На планшете коснитесь середины, затем выбранного получателя.</p><p id="keyboard-help">Клавиатура: перейдите к полю клавишей Tab. Enter или пробел берёт заявку, стрелки перемещают её. Ещё Enter или пробел отпускает заявку. Escape возвращает листик в середину.</p></div>
+    <noscript><p class="no-script">Для переноса заявки включите JavaScript. В этой истории можно поручить заявку владельцу бизнеса или роботу-сервису.</p></noscript>
+  </main>
+</body>
+</html>

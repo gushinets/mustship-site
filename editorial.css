@@ -1,0 +1,43 @@
+.hero-stage .hero-message .benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 0;font:400 14px/1.35 Pangolin,cursive;color:#445448}
+.hero-stage .hero-message .benefits li{display:flex;flex-direction:column;align-items:flex-start;justify-content:start;gap:6px;text-align:left;min-width:0}
+.hero-stage .hero-message .benefits .sketch-art{display:block;flex:0 0 36px;width:36px;height:36px;margin:0;stroke:#3b433d;stroke-width:1.7}
+.hero-stage .hero-message .benefits .pencil-echo{opacity:.35;stroke-width:.85}
+.hero-stage .hero-message .benefits .sketch-accent{stroke:#27814b}
+.sheet .services-vivid .services-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px 40px}
+.service-story{display:grid;grid-template-columns:minmax(0,1fr) 180px;grid-template-rows:1fr auto;gap:16px 22px;align-items:start;padding:0 0 26px;border-bottom:1px solid #a8b7a2;min-width:0;position:relative}
+
+.service-story .service-illustration{grid-column:2;grid-row:1/3;display:block;width:100%;height:190px;object-fit:contain;align-self:center;filter:contrast(1.3)}
+
+.service-narrative{grid-column:1;grid-row:1;min-width:0}
+.service-narrative h3{font:700 clamp(23px,2vw,27px)/1.3 Nunito,sans-serif;margin:0 0 16px;max-width:30ch;color:#273c2c}
+.service-narrative p{font:400 17px/1.6 Nunito,sans-serif;margin:0;max-width:64ch;color:#475249}
+.service-solution{margin-top:18px;padding:14px 16px;border-left:2px solid #6a9870;background:#e8efe4}
+.service-solution-label{display:flex;align-items:center;gap:8px;margin-bottom:7px;font:700 14px/1.4 Nunito,sans-serif;color:#22613b}
+.service-solution-label svg{flex:none;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.service-solution p{color:#294b34}
+.service-illustration-facing-copy{transform:scaleX(-1)}
+.contact-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+#form-note[data-state=error]{color:#963e32}
+#form-note[data-state=success]{color:#22613b}
+.inquiry-form button:disabled{cursor:wait;opacity:.7}
+.service-story-action{grid-column:1;grid-row:2;justify-self:start;min-height:40px;display:inline-flex;align-items:center;font:700 15px/1.45 Nunito,sans-serif;color:#176a3d;text-decoration:underline;text-underline-offset:4px}
+
+.principles-vivid-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px 56px}
+.principles-vivid-grid article{padding-left:20px;border-left:2px solid #7bbf8b;min-width:0}
+.principles-vivid-grid h3{font:700 24px/1.3 Nunito,sans-serif;margin:0;color:#b6e5c5;max-width:30ch}
+.principles-vivid-grid p{margin-top:14px;font:400 17px/1.6 Nunito,sans-serif;color:#e3eae0;max-width:58ch}
+.sheet .prototype-faq summary{font-size:19px}.sheet .prototype-faq details>p{max-width:78ch;line-height:1.65}
+@media(min-width:1100px){
+ .hero-stage .hero-composition{display:grid;grid-template-columns:48% 52%;grid-template-rows:auto auto;align-content:start;height:auto;min-height:620px;aspect-ratio:auto}
+ .hero-stage .hero-title{position:relative;inset:auto;grid-column:1;grid-row:1;width:min(90%,450px);margin:30px 0 0 var(--gutter)}
+ .hero-stage .hero-message{position:relative;inset:auto;grid-column:1;grid-row:2;width:calc(100% - var(--gutter));margin:24px 0 36px var(--gutter)}
+}
+@media(max-width:1050px){.sheet .services-vivid .services-grid{grid-template-columns:1fr;gap:34px}.service-story{grid-column:auto;grid-template-columns:minmax(0,1fr) 220px}.service-story .service-illustration{height:200px}.service-narrative h3{max-width:38ch}}
+@media(max-width:600px){
+ .hero-stage .hero-message .benefits{grid-template-columns:1fr 1fr;gap:14px 20px;font-size:14px}.hero-stage .hero-message .benefits li{flex-direction:row;align-items:center;gap:10px}
+ .service-story{grid-template-columns:1fr;gap:14px;padding-bottom:26px}
+ .service-story .service-illustration{grid-column:1;grid-row:1;width:min(100%,240px);height:180px;justify-self:center}
+ .service-narrative{grid-row:2}.service-story-action{grid-row:3}.service-narrative h3{font-size:23px;margin-bottom:12px}.service-narrative p{font-size:16px}
+ .principles-vivid-grid{grid-template-columns:1fr;gap:28px}.principles-vivid-grid h3{font-size:22px}.principles-vivid-grid p{font-size:16px}
+ .sheet .prototype-faq summary{font-size:18px}
+}

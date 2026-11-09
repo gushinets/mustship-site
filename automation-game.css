@@ -1,0 +1,5 @@
+.sheet .automation-game-section{display:block;background:var(--paper,#f6f6f2);color:var(--ink,#282c2e);padding:clamp(24px,4.2vw,60px);margin:0;max-width:none}
+.automation-game-frame{display:block;width:100%;height:760px;border:0;background:var(--paper,#f6f6f2);color-scheme:light}
+.automation-game-contact{display:flex;align-items:center;justify-content:center;margin:18px 0 0}
+.automation-game-contact .button{max-width:100%;min-height:48px;padding:12px 20px;font:700 16px/1.35 Nunito,sans-serif;text-align:center}
+@media(max-width:600px){.sheet .automation-game-section{padding:28px 13px}.automation-game-contact{margin-top:14px}}
